@@ -1,0 +1,17 @@
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build / IDE artifacts
+.vscode/
+.idea/
+build/
+install/
+log/
